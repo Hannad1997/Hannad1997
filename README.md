@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Hannad 👋
 
-<!--
-**Hannad1997/Hannad1997** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MSc Data Science student at the University of Southern Denmark (Business & Administration profile) — **graduating June 2027**
+💼 **Currently looking for a student job now, and a full-time position from summer 2027**
 
-Here are some ideas to get you started:
+I bridge **data and business**, with a BSc in International Business and Marketing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔍 **Tools:** Python · SQL · R · Data visualization · Sentiment analysis
+📈 **Business focus:** Customer analytics · Marketing data · Forecasting · SEO
+⚽ **Passion:** Football analytics and sports business
+🏢 **Experience:** SEO at Sportsworld (Frasers Group) across five European markets
+
+📍 Copenhagen, Denmark
+📫 [LinkedIn](https://www.linkedin.com/in/hannad-hassan-0661b832b/) · Hannad.hassan@hotmail.com — feel free to reach out!
